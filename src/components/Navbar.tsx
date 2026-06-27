@@ -5,7 +5,6 @@ import logoImage from '../images/Logo.jpg';
 const navLinks = [
   { label: 'Services', href: '#services' },
   { label: 'About', href: '#about' },
-  { label: 'Testimonials', href: '#testimonials' },
   { label: 'Contact', href: '#contact' },
 ];
 
