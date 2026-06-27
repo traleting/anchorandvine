@@ -1,15 +1,14 @@
 import { CheckCircle2, LineChart, Lock, Sprout } from 'lucide-react';
 import RapelangImage from '../images/Rapelang Lesetla.jpeg';
-import MaseengImage from '../images/Maseeng Mareletse.jpeg';
 
 const values = [
-  { icon: Lock, title: 'Confidentiality', description: 'Your operations, finances, and business intelligence stay secure and private.' },
+  { icon: Lock, title: 'Confidentiality', description: 'Your operations, client details, and business intelligence stay secure and private.' },
   { icon: LineChart, title: 'Accountability', description: 'We deliver measurable results and keep you informed every step of the way.' },
   { icon: Sprout, title: 'Sustainable Growth', description: 'Systems and structures that evolve with your business, not temporary fixes.' },
   { icon: CheckCircle2, title: 'Reliability', description: 'You can count on us to show up, follow through, and execute with precision.' },
 ];
 
-const directors = [
+const founder = [
   {
     name: 'Rapelang Lesetla',
     role: 'Director — Operations & Execution Lead',
@@ -18,21 +17,10 @@ const directors = [
       'Strategic planning support',
       'Executive level administrative coordination',
       'Staff and client coordination',
-      'Market and operational analysis',
+      'CIPC administration support',
+      'COIDA registration and compliance support',
     ],
-    bio: 'Rapelang brings extensive experience across administration, operations, retail environments, executive support, customer coordination, and market research analysis. She ensures your day-to-day operations run seamlessly and professionally.',
-  },
-  {
-    name: 'Maseeng Mareletse',
-    role: 'Director — Compliance & Governance Lead',
-    image: MaseengImage,
-    strengths: [
-      'Compliance oversight and risk management',
-      'Policy and regulatory tracking',
-      'Financial coordination and audit readiness',
-      'Detail-driven governance support',
-    ],
-    bio: 'With a fiduciary background as an assistant and trust officer, Maseeng ensures every client engagement is grounded in accountability and clarity. She safeguards the foundation of your business while supporting sustainable growth.',
+    bio: 'Rapelang brings extensive experience across administration, operations, retail environments, executive support, customer coordination, and business compliance administration. She ensures your day-to-day operations run seamlessly and professionally.',
   },
 ];
 
@@ -57,7 +45,7 @@ export default function About() {
                 Anchor & Vine was founded with one clear purpose: to help business owners reclaim their time and operate with confidence.
               </p>
               <p className="font-sans text-lg text-slate-700 leading-relaxed font-300">
-                We partner with entrepreneurs, professionals, and growing businesses who need more than just a virtual assistant — they need structured, reliable, executive-level administrative support.
+                We partner with entrepreneurs, professionals, and growing businesses who need more than just task support: they need structured, reliable, executive-level administrative support.
               </p>
               <div className="pt-4 space-y-3">
                 <div className="flex gap-3">
@@ -70,7 +58,7 @@ export default function About() {
                 </div>
                 <div className="flex gap-3">
                   <CheckCircle2 size={20} className="text-teal-600 flex-shrink-0 mt-1" />
-                  <span className="font-sans text-base text-slate-700 font-400">We protect compliance and financial order.</span>
+                  <span className="font-sans text-base text-slate-700 font-400">We keep communication and admin moving.</span>
                 </div>
               </div>
             </div>
@@ -96,15 +84,15 @@ export default function About() {
               Leadership
             </span>
             <h3 className="font-serif text-4xl md:text-5xl font-400 text-navy-900">
-              Our Directors
+              Meet The Founder
             </h3>
             <p className="font-sans text-lg text-slate-600 font-300 max-w-2xl mx-auto mt-4">
-              Two strategic operators who combine operational discipline with fiduciary precision, helping business owners move from overwhelm to organized, compliant, and scalable operations.
+              Strategic operational support for business owners who want to move from overwhelm to organized, consistent, and scalable day-to-day operations.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            {directors.map((director) => (
+          <div className="grid max-w-2xl mx-auto gap-8">
+            {founder.map((director) => (
               <div key={director.name} className="bg-white rounded-2xl p-8 shadow-soft border border-slate-200">
                 <div className="flex items-center gap-4 mb-6">
                   <img src={director.image} alt={director.name} className="w-16 h-16 rounded-full object-cover border-2 border-teal-100" />

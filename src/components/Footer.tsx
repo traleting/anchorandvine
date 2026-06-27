@@ -4,10 +4,10 @@ import logoImage from '../images/Logo.jpg';
 const footerLinks = {
   Services: [
     'Document Management',
-    'Compliance & Deadlines',
+    'Calendar & Deadline Support',
     'Client Onboarding',
-    'Financial Coordination',
-    'Audit Preparation',
+    'Inbox & Communication Support',
+    'Research & Reporting',
     'Stakeholder Liaison',
   ],
   Company: ['About', 'Services', 'Contact'],

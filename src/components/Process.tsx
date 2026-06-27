@@ -9,7 +9,7 @@ const steps = [
   {
     icon: FileText,
     title: 'Custom Service Plan',
-    description: 'We craft a tailored operational support plan that addresses your compliance, financial, and administrative needs with clear scope and transparent pricing.',
+    description: 'We craft a tailored operational support plan that addresses your administrative, coordination, and workflow needs with clear scope and transparent pricing.',
   },
   {
     icon: Zap,

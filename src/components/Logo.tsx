@@ -6,7 +6,7 @@ export default function Logo({ size = 40 }: { size?: number }) {
       viewBox="0 0 80 80"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
-      aria-label="Anchor and Rose Logo"
+      aria-label="Anchor and Vine Logo"
     >
       <circle cx="40" cy="40" r="38" fill="#fae8ed" stroke="#e27d95" strokeWidth="1.5" />
       <line x1="40" y1="28" x2="40" y2="58" stroke="#be3d5d" strokeWidth="2" strokeLinecap="round" />

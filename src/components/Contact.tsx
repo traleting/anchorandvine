@@ -37,9 +37,17 @@ export default function Contact() {
       const response = await emailjs.send(serviceId, templateId, templateParams);
       console.log('Email sent successfully:', response);
       setSubmitted(true);
-    } catch (error: any) {
+    } catch (error: unknown) {
       console.error('Email sending failed:', error);
-      alert(`Failed to send inquiry: ${error.text || error.message || 'Unknown error'}`);
+      const message =
+        typeof error === 'object' && error !== null
+          ? 'text' in error && typeof error.text === 'string'
+            ? error.text
+            : 'message' in error && typeof error.message === 'string'
+              ? error.message
+              : 'Unknown error'
+          : 'Unknown error';
+      alert(`Failed to send inquiry: ${message}`);
     } finally {
       setLoading(false);
     }
@@ -58,7 +66,7 @@ export default function Contact() {
               <span className="block italic text-teal-600">Structured Operations?</span>
             </h2>
             <p className="font-sans text-lg text-slate-700 font-300 leading-relaxed mb-10">
-              Schedule a free consultation with our team. We'll discuss your operational needs and show you how Anchor & Vine can transform your business.
+              Schedule a free consultation. We'll discuss your operational needs and show you how Anchor & Vine can transform your business.
             </p>
 
             <div className="space-y-5">

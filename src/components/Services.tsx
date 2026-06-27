@@ -1,4 +1,4 @@
-import { FileStack, DollarSign, Users, Briefcase, Search, AlertCircle } from 'lucide-react';
+import { CalendarCheck, FileStack, Inbox, Users, Briefcase, Search } from 'lucide-react';
 
 const services = [
   {
@@ -7,9 +7,9 @@ const services = [
     description: 'Secure filing, organization, and access to critical business documents with confidentiality protocols.',
   },
   {
-    icon: AlertCircle,
-    title: 'Compliance & Deadlines',
-    description: 'Tracking regulatory requirements, deadline management, and policy updates to protect your business.',
+    icon: CalendarCheck,
+    title: 'Calendar & Deadline Support',
+    description: 'Scheduling, reminders, appointment coordination, and follow-up tracking that keep your week organized.',
   },
   {
     icon: Users,
@@ -17,19 +17,19 @@ const services = [
     description: 'KYC support, client documentation, and structured onboarding processes that protect and scale.',
   },
   {
-    icon: DollarSign,
-    title: 'Financial Coordination',
-    description: 'Invoicing, expense logging, payment coordination, and budget monitoring for clean financial records.',
+    icon: Inbox,
+    title: 'Inbox & Communication Support',
+    description: 'Email triage, response drafting, follow-ups, and organized communication that keeps work moving.',
   },
   {
     icon: Search,
-    title: 'Audit Preparation',
-    description: 'Financial organization, documentation compilation, and audit-ready records management.',
+    title: 'Research & Reporting',
+    description: 'Market research, supplier comparisons, data gathering, and clear summaries for faster decisions.',
   },
   {
     icon: Briefcase,
     title: 'Stakeholder Liaison',
-    description: 'Executive communication, coordination with auditors, bookkeepers, suppliers, and stakeholders.',
+    description: 'Executive communication and coordination with clients, suppliers, partners, and key stakeholders.',
   },
 ];
 
@@ -46,7 +46,7 @@ export default function Services() {
             <span className="block italic text-teal-600">Your Business Needs</span>
           </h2>
           <p className="font-sans text-lg text-slate-600 font-300 max-w-2xl mx-auto leading-relaxed">
-            From document management to compliance tracking and financial coordination, we handle the structural details that let your business scale confidently.
+            From document management to scheduling, communication, and coordination, we handle the structural details that let your business scale confidently.
           </p>
         </div>
 
@@ -76,7 +76,7 @@ export default function Services() {
           <div className="text-center">
             <div className="font-serif text-4xl font-600 text-teal-600 mb-2">360°</div>
             <h4 className="font-serif text-lg font-500 text-navy-900 mb-2">Full Coverage</h4>
-            <p className="font-sans text-sm text-slate-600 font-300">Operations, compliance, and financial support in one partnership.</p>
+            <p className="font-sans text-sm text-slate-600 font-300">Administrative, coordination, and operational support in one partnership.</p>
           </div>
           <div className="text-center border-x border-slate-200 px-6">
             <div className="font-serif text-4xl font-600 text-teal-600 mb-2">Custom</div>

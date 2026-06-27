@@ -68,8 +68,8 @@ export default function Hero() {
             </div>
             <div className="w-px h-10 bg-slate-200" />
             <div>
-              <div className="font-serif text-2xl font-600 text-teal-600">Compliance</div>
-              <div className="font-sans text-xs text-slate-600 font-400 mt-0.5">Governance Lead</div>
+              <div className="font-serif text-2xl font-600 text-teal-600">Admin</div>
+              <div className="font-sans text-xs text-slate-600 font-400 mt-0.5">Executive Support</div>
             </div>
             <div className="w-px h-10 bg-slate-200" />
             <div>
@@ -86,8 +86,8 @@ export default function Hero() {
               <img src={logoImage} alt="Anchor and Vine logo" className="max-h-40 max-w-40 object-contain rounded-xl" />
             </div>
             <div className="absolute -top-4 -right-4 bg-white rounded-2xl shadow-card px-4 py-3 border border-navy-100">
-              <div className="font-sans text-xs text-slate-600 font-500">Strategic Operators</div>
-              <div className="font-serif text-sm font-600 text-navy-900 mt-1">2 Directors</div>
+              <div className="font-sans text-xs text-slate-600 font-500">Dedicated Support</div>
+              <div className="font-serif text-sm font-600 text-navy-900 mt-1">Founder Led</div>
             </div>
             <div className="absolute -bottom-4 -left-4 bg-white rounded-2xl shadow-card px-4 py-3 border border-teal-100">
               <div className="flex items-center gap-2">
